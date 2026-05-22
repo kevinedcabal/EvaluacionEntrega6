@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "1",
+    "latitud": 6.17591,
+    "longitud": -75.59174,
+    "tiempoEstimado": "10",
+    "descripcion": "ok"
+  },
+  {
+    "nombre": "2",
+    "latitud": 6.25028,
+    "longitud": -75.5675,
+    "tiempoEstimado": "30",
+    "descripcion": "medellin"
+  }
+]
